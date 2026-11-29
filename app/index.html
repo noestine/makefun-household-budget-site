@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Ledger — Household Budget</title>
+<meta name="description" content="Home Ledger is a working household budget site for the Rivera family: a monthly dashboard, a 50/30/20 planner, an expense tracker, savings goals, bills and a plain-English budgeting guide.">
+<link rel="icon" href="./favicon.svg">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#/"><span class="brand-mark">$</span><span class="brand-name">Home Ledger</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/planner" data-nav="planner">Planner</a>
+      <a href="#/expenses" data-nav="expenses">Expenses</a>
+      <a href="#/goals" data-nav="goals">Goals</a>
+      <a href="#/bills" data-nav="bills">Bills</a>
+      <a href="#/guide" data-nav="guide">Guide</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="wrap"></main>
+<footer class="site-foot">
+  <div class="wrap">
+    <p>Home Ledger — a household budget site for the Rivera family, November 2026. All figures are a worked example: income $5,400 a month, every total computed from the expense rows. Your numbers will differ; the method is the same.</p>
+    <p>Saved changes (added expenses, paid bills, goal contributions) live only in this browser, in local storage. Nothing leaves the device.</p>
+  </div>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
